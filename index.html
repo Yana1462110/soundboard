@@ -8,12 +8,8 @@
 
 <title>Mijn Soundboard</title>
 
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta http-equiv="Pragma" content="no-cache">
-<meta http-equiv="Expires" content="0">
-
-<link rel="stylesheet" href="style.css?v=10">
-<link rel="manifest" href="manifest.json?v=10">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
 
 
 </head>
@@ -46,27 +42,17 @@
 <button onclick="playSound('fietsen.mp3')">
     Fietsen
 </button>
+
+<button onclick="playSound('love you.mp3')">
+    Love You
+</button>
 </div>
 
-<script src="script.js?v=10"></script>
+<script src="script.js"></script>
 
 <script>
     if ("serviceWorker" in navigator) {
-        navigator.serviceWorker.getRegistrations()
-            .then(registrations => Promise.all(
-                registrations.map(registration => registration.unregister())
-            ))
-            .catch(error => console.error("Kon oude service worker niet verwijderen:", error));
-    }
-
-    if ("caches" in window) {
-        caches.keys()
-            .then(names => Promise.all(
-                names
-                    .filter(name => name.startsWith("soundboard-"))
-                    .map(name => caches.delete(name))
-            ))
-            .catch(error => console.error("Kon oude soundboard-cache niet wissen:", error));
+        navigator.serviceWorker.register("service-worker.js");
     }
 </script>
  
