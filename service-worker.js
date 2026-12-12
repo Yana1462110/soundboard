@@ -1,4 +1,4 @@
-const CACHE_NAME = "soundboard-v6";
+const CACHE_NAME = "soundboard-v7";
 
 const FILES_TO_CACHE = [
 "./",
