@@ -1,0 +1,29 @@
+const CACHE_NAME = "soundboard-v2";
+
+const FILES_TO_CACHE = [
+"./",
+"./index.html",
+"./style.css",
+"./script.js",
+"./manifest.json",
+"./boos.mp3",
+"./bird.mp3",
+"./slaapwel.mp3",
+"./confetti.mp3"
+];
+
+self.addEventListener("install", event => {
+event.waitUntil(
+caches.open(CACHE_NAME).then(cache => {
+return cache.addAll(FILES_TO_CACHE);
+})
+);
+});
+
+self.addEventListener("fetch", event => {
+event.respondWith(
+caches.match(event.request).then(response => {
+return response || fetch(event.request);
+})
+);
+});
