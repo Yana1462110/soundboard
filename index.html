@@ -16,6 +16,8 @@
 
 <body>
 
+<button class="back-button" type="button" onclick="goBack()">Terug</button>
+
 <h1>Mijn Soundboard</h1>
 
 <div class="soundboard">
@@ -48,7 +50,10 @@
 
 <script>
     if ("serviceWorker" in navigator) {
-        navigator.serviceWorker.register("service-worker.js");
+        navigator.serviceWorker
+            .register("service-worker.js", { updateViaCache: "none" })
+            .then(registration => registration.update())
+            .catch(error => console.error("Kon service worker niet laden:", error));
     }
 </script>
  
