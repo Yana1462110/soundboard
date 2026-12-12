@@ -12,13 +12,19 @@ font-size: 40px;
 margin-bottom: 30px;
 }
 
+.buttons {
+display: grid;
+grid-template-columns: repeat(4, max-content);
+justify-content: center;
+gap: 12px;
+}
+
 button {
 background-color: #3b82f6;
 color: white;
 border: none;
 border-radius: 12px;
 padding: 20px 40px;
-margin: 10px;
 font-size: 22px;
 cursor: pointer;
 }
@@ -29,4 +35,25 @@ background-color: #2563eb;
 
 button:active {
 transform: scale(0.95);
+}
+
+@media (max-width: 640px) {
+body {
+padding: 24px 16px;
+}
+
+h1 {
+font-size: 34px;
+margin-top: 0;
+margin-bottom: 24px;
+}
+
+.buttons {
+grid-template-columns: repeat(2, minmax(0, 180px));
+}
+
+button {
+padding: 14px 20px;
+font-size: 20px;
+}
 }
