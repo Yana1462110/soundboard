@@ -1,0 +1,8 @@
+{
+"name": "Mijn Soundboard",
+"short_name": "Soundboard",
+"start_url": ".",
+"display": "standalone",
+"background_color": "#222222",
+"theme_color": "#3b82f6"
+}
