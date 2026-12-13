@@ -43,7 +43,7 @@ transform: scale(0.95);
 position: fixed;
 right: 16px;
 bottom: 16px;
-width: clamp(72px, 18vw, 120px);
+width: clamp(64px, 15vw, 96px);
 aspect-ratio: 1;
 object-fit: cover;
 border-radius: 12px;
