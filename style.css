@@ -5,6 +5,7 @@ font-family: Arial, sans-serif;
 text-align: center;
 margin: 0;
 padding: 40px;
+padding-bottom: 150px;
 }
 
 h1 {
@@ -36,4 +37,14 @@ background-color: #222222;
 
 button:active {
 transform: scale(0.95);
+}
+
+.corner-image {
+position: fixed;
+right: 16px;
+bottom: 16px;
+width: clamp(72px, 18vw, 120px);
+aspect-ratio: 1;
+object-fit: cover;
+border-radius: 12px;
 }
