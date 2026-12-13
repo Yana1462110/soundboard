@@ -1,8 +1,8 @@
 {
-"name": "Mijn Soundboard",
-"short_name": "Soundboard",
+"name": "Tom's Soundboard",
+"short_name": "Tom's Soundboard",
 "start_url": ".",
 "display": "standalone",
-"background_color": "#222222",
-"theme_color": "#3b82f6"
+"background_color": "#dc2626",
+"theme_color": "#dc2626"
 }
