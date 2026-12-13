@@ -1,5 +1,5 @@
 body {
-background-color: #222222;
+background-color: #dc2626;
 color: white;
 font-family: Arial, sans-serif;
 text-align: center;
@@ -21,7 +21,7 @@ margin: 0 auto;
 }
 
 button {
-background-color: #3b82f6;
+background-color: #dc2626;
 color: white;
 border: none;
 border-radius: 12px;
@@ -31,7 +31,7 @@ cursor: pointer;
 }
 
 button:hover {
-background-color: #2563eb;
+background-color: #b91c1c;
 }
 
 button:active {
