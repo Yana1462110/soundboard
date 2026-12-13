@@ -41,10 +41,11 @@ transform: scale(0.95);
 
 .corner-image {
 position: fixed;
-right: 16px;
-bottom: 16px;
-width: clamp(24px, 5.5vw, 36px);
+right: 0;
+bottom: 0;
+width: 10px;
+height: 10px;
 aspect-ratio: 1;
 object-fit: cover;
-border-radius: 12px;
+border-radius: 2px;
 }
