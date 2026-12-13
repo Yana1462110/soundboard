@@ -21,7 +21,7 @@ margin: 0 auto;
 }
 
 button {
-background-color: #dc2626;
+background-color: #000000;
 color: white;
 border: none;
 border-radius: 12px;
@@ -31,7 +31,7 @@ cursor: pointer;
 }
 
 button:hover {
-background-color: #b91c1c;
+background-color: #222222;
 }
 
 button:active {
