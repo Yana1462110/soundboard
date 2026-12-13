@@ -1,4 +1,4 @@
-const CACHE_NAME = "soundboard-v7";
+const CACHE_NAME = "soundboard-v8";
 
 const FILES_TO_CACHE = [
 "./",
@@ -20,7 +20,7 @@ self.addEventListener("install", event => {
 event.waitUntil(
 caches.open(CACHE_NAME).then(cache => {
 return cache.addAll(FILES_TO_CACHE);
-})
+}).then(() => self.skipWaiting())
 );
 });
 
@@ -30,7 +30,7 @@ caches.keys().then(cacheNames => Promise.all(
 cacheNames
 .filter(cacheName => cacheName.startsWith("soundboard-") && cacheName !== CACHE_NAME)
 .map(cacheName => caches.delete(cacheName))
-))
+)).then(() => self.clients.claim())
 );
 });
 
